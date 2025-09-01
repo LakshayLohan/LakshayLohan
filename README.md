@@ -9,8 +9,9 @@
 <!-- Typing SVG Header -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=B.Tech+CS+Graduate;AI+%7C+ML+%7C+Deep+Learning+Enthusiast;Full+Stack+Developer+%7C+React+%26+Tailwind;IoT+%7C+Arduino+%7C+Innovation+Lover" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=B.Tech+CS+Graduate;Software+Developer+%7C+Tech+Explorer;Full+Stack+Developer+%7C+React+%26+Tailwind;IoT+%7C+Arduino+%7C+Innovation+Lover" alt="Typing SVG" />
   </a>
+
 </p>
 
 <p align="center">
