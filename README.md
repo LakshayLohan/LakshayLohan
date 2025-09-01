@@ -9,9 +9,10 @@
 <!-- Typing SVG Header -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Final+Year+CSAI+Student;AI+%7C+ML+%7C+Deep+Learning+Enthusiast;Full+Stack+Developer+%7C+React+%26+Tailwind;IoT+%7C+Arduino+%7C+Innovation+Lover" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=B.Tech+CS+Graduate;AI+%7C+ML+%7C+Deep+Learning+Enthusiast;Full+Stack+Developer+%7C+React+%26+Tailwind;IoT+%7C+Arduino+%7C+Innovation+Lover" alt="Typing SVG" />
   </a>
 </p>
+
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Aarti2417&label=Profile%20Views&color=ff69b4&style=for-the-badge"/>
 </p>
@@ -19,11 +20,11 @@
 ---
 
 ## 👩‍💻 About Me    
-🎓 Completed B.Tech in Computer Science from **Netaji Subhas University of Technology**
-💡 Passionate about **Web Development and Emerging Technologies**
-🔭 Actively preparing for career opportunities & enhancing problem-solving skills
-🌱 Exploring **Full-Stack Development**
-📊 Strong interest in **Data Science & Industry Applications**
+🎓 **B.Tech Graduate in Computer Science** from **Netaji Subhas University of Technology**  
+💡 Passionate about **Web Development and Emerging Technologies**  
+🔭 Actively preparing for **career opportunities & enhancing problem-solving skills**  
+🌱 Exploring **Full-Stack Development**  
+📊 Strong interest in **Data Science & Industry Applications**  
 
 ---
 
